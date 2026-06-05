@@ -1,0 +1,86 @@
+.nit{
+  color: red;
+}
+
+.guru {
+  border: 1px solid black;
+  margin: 20px;
+  padding:20px;
+}
+
+.guru h1{
+  font-size:20px;
+  width:310px;
+}
+
+.h1cls{
+  border: 1px solid black;
+  margin: 20px;
+  padding:20px;
+}
+
+.h1cls{
+  font-size: 10px;
+  width:310px;
+}
+
+body {
+  color: red;
+  font-family:arial,sans-serif;
+  background-color:black;
+}
+
+
+.container{
+  text-align:center;
+  margin-top:100px;
+}
+
+h1{
+  font-size: 3rem;
+  margin-bottom: 50px;
+}
+.profiles{
+  display:flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom : 30px;
+}
+.profile {
+  cursor: pointer;
+}
+
+.profile img {
+  width: 150px;
+  height: 150px;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.profile img:hover {
+  transform: scale(1.1);
+  border: 3px solid white;
+}
+
+.profile p {
+  margin-top: 10px;
+  color: gray;
+}
+
+.profile:hover p {
+  color: white;
+}
+
+.manage-btn {
+  padding: 12px 25px;
+  background: transparent;
+  color: gray;
+  border: 1px solid gray;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.manage-btn:hover {
+  color: white;
+  border-color: white;
+}
